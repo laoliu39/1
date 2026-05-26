@@ -42,7 +42,8 @@
       },
       "notices": {
         "forceRefreshCompleted": "강제 새로고침 완료",
-        "emergencyRefreshFailed": "긴급 새로고침 실패: {{message}}"
+        "emergencyRefreshFailed": "긴급 새로고침 실패: {{message}}",
+        "emergencyRefreshTooltip": "Data issue detected. Click to force refresh"
       }
     },
     "title": "프로필"

@@ -52,7 +52,9 @@
       "disconnectFailed": "Failed to disconnect from proxy chain",
       "duplicateNode": "Proxy node already exists in chain",
       "entryNode": "Кереш",
-      "exitNode": "Чыгыш"
+      "exitNode": "Чыгыш",
+      "noGroups": "No proxy groups available",
+      "nodeCount": "nodes: {{count}}"
     },
     "messages": {
       "directMode": "Туры режим"

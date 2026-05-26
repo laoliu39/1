@@ -42,7 +42,8 @@
       },
       "notices": {
         "forceRefreshCompleted": "Force refresh completed",
-        "emergencyRefreshFailed": "Emergency refresh failed: {{message}}"
+        "emergencyRefreshFailed": "Emergency refresh failed: {{message}}",
+        "emergencyRefreshTooltip": "Data issue detected. Click to force refresh"
       }
     },
     "title": "Profiles"
@@ -59,7 +60,7 @@
     "menu": {
       "home": "Home",
       "select": "Select",
-      "shareQrCode": "Share QR Code",
+      "shareQrCode": "Share QR code",
       "editInfo": "Edit Info",
       "editFile": "Edit File",
       "editRules": "Edit Rules",
@@ -180,7 +181,7 @@
       "title": "Script Console"
     },
     "qrViewer": {
-      "title": "Subscription QR Code"
+      "title": "Subscription QR code"
     }
   }
 }

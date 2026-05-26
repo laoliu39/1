@@ -42,7 +42,8 @@
       },
       "notices": {
         "forceRefreshCompleted": "Принудительное обновление завершено",
-        "emergencyRefreshFailed": "Экстренное обновление не удалось: {{message}}"
+        "emergencyRefreshFailed": "Экстренное обновление не удалось: {{message}}",
+        "emergencyRefreshTooltip": "Обнаружена проблема с данными. Нажмите, чтобы принудительно обновить"
       }
     },
     "title": "Профили"
@@ -59,7 +60,7 @@
     "menu": {
       "home": "Главная",
       "select": "Выбрать",
-      "shareQrCode": "Share QR Code",
+      "shareQrCode": "Поделиться QR-кодом",
       "editInfo": "Изменить информацию",
       "editFile": "Изменить файл",
       "editRules": "Редактировать правила",
@@ -180,7 +181,7 @@
       "title": "Консоль скрипта"
     },
     "qrViewer": {
-      "title": "Subscription QR Code"
+      "title": "QR-код подписки"
     }
   }
 }

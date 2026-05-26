@@ -42,7 +42,8 @@
       },
       "notices": {
         "forceRefreshCompleted": "Force refresh completed",
-        "emergencyRefreshFailed": "Emergency refresh failed: {{message}}"
+        "emergencyRefreshFailed": "Emergency refresh failed: {{message}}",
+        "emergencyRefreshTooltip": "Data issue detected. Click to force refresh"
       }
     },
     "title": "Suscripciones"

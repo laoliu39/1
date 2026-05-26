@@ -95,7 +95,19 @@
         "directMode": "直接接続モード",
         "group": "プロキシグループ",
         "proxy": "ノード",
-        "noActiveNode": "アクティブなプロキシノードがありません。"
+        "noActiveNode": "アクティブなプロキシノードがありません。",
+        "noProxyNode": "No proxy node"
+      },
+      "status": {
+        "testing": "Testing",
+        "untested": "Not tested",
+        "error": "Error",
+        "timeout": "Timeout",
+        "highLatency": "High latency",
+        "mediumLatency": "Medium latency",
+        "goodLatency": "Good latency",
+        "excellentLatency": "Excellent latency",
+        "notInitialized": "Not initialized"
       }
     },
     "tests": {

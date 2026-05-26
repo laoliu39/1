@@ -429,6 +429,8 @@
         "update": "Update"
       },
       "messages": {
+        "defaultReleaseNotes": "New version is available.",
+        "releaseNotesUnavailable": "Release notes for this update are not available in your language. Open the release page on GitHub to view details.",
         "portableError": "The portable version does not support in-app updates. Please manually download and replace it",
         "breakChangeError": "This version is a major update and does not support in-app updates. Please uninstall it and manually download and install the new version"
       }
