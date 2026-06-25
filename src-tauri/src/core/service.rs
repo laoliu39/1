@@ -135,8 +135,7 @@ fn uninstall_service() -> Result<()> {
         StdCommand::new(&uninstall_path).status()?
     } else {
         let result = StdCommand::new(&elevator)
-            .arg("sh")
-            .arg("-c")
+            .arg("--disable-internal-agent")
             .arg(&uninstall_shell)
             .status()?;
 
@@ -191,8 +190,7 @@ fn install_service() -> Result<()> {
         StdCommand::new(&install_path).output()?
     } else {
         let result = StdCommand::new(&elevator)
-            .arg("sh")
-            .arg("-c")
+            .arg("--disable-internal-agent")
             .arg(&install_shell)
             .output()?;
 
