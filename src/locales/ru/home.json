@@ -95,7 +95,19 @@
         "directMode": "Прямой режим",
         "group": "Группа",
         "proxy": "Прокси",
-        "noActiveNode": "Нет активного прокси"
+        "noActiveNode": "Нет активного прокси",
+        "noProxyNode": "Нет прокси-узла"
+      },
+      "status": {
+        "testing": "Проверяется",
+        "untested": "Не проверялся",
+        "error": "Ошибка",
+        "timeout": "Тайм-аут",
+        "highLatency": "Высокая задержка",
+        "mediumLatency": "Средняя задержка",
+        "goodLatency": "Хорошая задержка",
+        "excellentLatency": "Отличная задержка",
+        "notInitialized": "Не инициализировано"
       }
     },
     "tests": {

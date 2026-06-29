@@ -38,6 +38,7 @@ const GITHUB_ALERT_PATTERN =
   /^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\][\t ]*\n?/i
 const GITHUB_ALERT_CLASS_PATTERN =
   /markdown-alert-(note|tip|important|warning|caution)/
+const HAN_SCRIPT_PATTERN = /\p{Script=Han}/u
 
 const getAlertTypeFromClassName = (
   className: unknown,
@@ -105,7 +106,7 @@ const remarkGitHubAlerts = () => {
 }
 
 export function UpdateViewer({ ref }: { ref?: Ref<DialogRef> }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
 
   const [open, setOpen] = useState(false)
   const updateState = useUpdateState()
@@ -128,12 +129,19 @@ export function UpdateViewer({ ref }: { ref?: Ref<DialogRef> }) {
     close: () => setOpen(false),
   }))
 
+  const activeLanguage = i18n.resolvedLanguage ?? i18n.language
   const markdownContent = useMemo(() => {
     if (!updateInfo?.body) {
-      return 'New Version is available'
+      return t('settings.modals.update.messages.defaultReleaseNotes')
+    }
+    if (
+      activeLanguage?.toLowerCase().startsWith('ru') &&
+      HAN_SCRIPT_PATTERN.test(updateInfo.body)
+    ) {
+      return t('settings.modals.update.messages.releaseNotesUnavailable')
     }
     return updateInfo?.body
-  }, [updateInfo])
+  }, [activeLanguage, t, updateInfo])
 
   const breakChangeFlag = useMemo(() => {
     if (!updateInfo?.body) {

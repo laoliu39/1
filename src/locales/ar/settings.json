@@ -430,7 +430,9 @@
       },
       "messages": {
         "portableError": "الإصدار المحمول لا يدعم التحديث داخل التطبيق. يرجى التنزيل والاستبدال يدويًا",
-        "breakChangeError": "هذا الإصدار هو تحديث رئيسي ولا يدعم التحديث داخل التطبيق. يرجى إلغاء التثبيت وتنزيل الإصدار الجديد وتثبيته يدويًا"
+        "breakChangeError": "هذا الإصدار هو تحديث رئيسي ولا يدعم التحديث داخل التطبيق. يرجى إلغاء التثبيت وتنزيل الإصدار الجديد وتثبيته يدويًا",
+        "defaultReleaseNotes": "New version is available.",
+        "releaseNotesUnavailable": "Release notes for this update are not available in your language. Open the release page on GitHub to view details."
       }
     },
     "sysproxy": {

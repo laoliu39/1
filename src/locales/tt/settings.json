@@ -430,7 +430,9 @@
       },
       "messages": {
         "portableError": "Портатив версиядә кушымта эчендә яңарту хупланмый, кулдан төшереп алыгыз",
-        "breakChangeError": "Бу зур яңарту, ул кушымта эчендә яңартылмый. Борып алып ташлап, яңадан урнаштыру сорала."
+        "breakChangeError": "Бу зур яңарту, ул кушымта эчендә яңартылмый. Борып алып ташлап, яңадан урнаштыру сорала.",
+        "defaultReleaseNotes": "New version is available.",
+        "releaseNotesUnavailable": "Release notes for this update are not available in your language. Open the release page on GitHub to view details."
       }
     },
     "sysproxy": {

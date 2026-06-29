@@ -95,7 +95,19 @@
         "directMode": "직접 모드",
         "group": "그룹",
         "proxy": "프록시",
-        "noActiveNode": "활성 프록시 노드 없음"
+        "noActiveNode": "활성 프록시 노드 없음",
+        "noProxyNode": "No proxy node"
+      },
+      "status": {
+        "testing": "Testing",
+        "untested": "Not tested",
+        "error": "Error",
+        "timeout": "Timeout",
+        "highLatency": "High latency",
+        "mediumLatency": "Medium latency",
+        "goodLatency": "Good latency",
+        "excellentLatency": "Excellent latency",
+        "notInitialized": "Not initialized"
       }
     },
     "tests": {

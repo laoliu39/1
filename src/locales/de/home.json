@@ -95,7 +95,19 @@
         "directMode": "Direct Mode",
         "group": "Proxy-Gruppe",
         "proxy": "Knoten",
-        "noActiveNode": "Kein aktiver Proxy-Knoten"
+        "noActiveNode": "Kein aktiver Proxy-Knoten",
+        "noProxyNode": "No proxy node"
+      },
+      "status": {
+        "testing": "Testing",
+        "untested": "Not tested",
+        "error": "Error",
+        "timeout": "Timeout",
+        "highLatency": "High latency",
+        "mediumLatency": "Medium latency",
+        "goodLatency": "Good latency",
+        "excellentLatency": "Excellent latency",
+        "notInitialized": "Not initialized"
       }
     },
     "tests": {

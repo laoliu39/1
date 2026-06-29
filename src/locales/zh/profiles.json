@@ -42,7 +42,8 @@
       },
       "notices": {
         "forceRefreshCompleted": "数据已强制刷新",
-        "emergencyRefreshFailed": "紧急刷新失败: {{message}}"
+        "emergencyRefreshFailed": "紧急刷新失败: {{message}}",
+        "emergencyRefreshTooltip": "Data issue detected. Click to force refresh"
       }
     },
     "title": "订阅"

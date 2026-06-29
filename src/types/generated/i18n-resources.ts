@@ -73,7 +73,19 @@ export interface TranslationResources {
             globalMode: string
             group: string
             noActiveNode: string
+            noProxyNode: string
             proxy: string
+          }
+          status: {
+            error: string
+            excellentLatency: string
+            goodLatency: string
+            highLatency: string
+            mediumLatency: string
+            notInitialized: string
+            testing: string
+            timeout: string
+            untested: string
           }
           title: string
         }
@@ -369,6 +381,7 @@ export interface TranslationResources {
           }
           notices: {
             emergencyRefreshFailed: string
+            emergencyRefreshTooltip: string
             forceRefreshCompleted: string
           }
           notifications: {
@@ -439,6 +452,8 @@ export interface TranslationResources {
           instruction: string
           minimumNodes: string
           minimumNodesHint: string
+          nodeCount: string
+          noGroups: string
           warning: string
         }
         labels: {
@@ -1047,7 +1062,9 @@ export interface TranslationResources {
           }
           messages: {
             breakChangeError: string
+            defaultReleaseNotes: string
             portableError: string
+            releaseNotesUnavailable: string
           }
           title: string
         }

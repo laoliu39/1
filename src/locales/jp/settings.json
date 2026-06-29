@@ -430,7 +430,9 @@
       },
       "messages": {
         "portableError": "ポータブル版ではアプリケーション内での更新はサポートされていません。手動でダウンロードして置き換えてください。",
-        "breakChangeError": "このバージョンは重大な更新であり、アプリケーション内での更新はサポートされていません。アンインストールしてから手動でダウンロードしてインストールしてください。"
+        "breakChangeError": "このバージョンは重大な更新であり、アプリケーション内での更新はサポートされていません。アンインストールしてから手動でダウンロードしてインストールしてください。",
+        "defaultReleaseNotes": "New version is available.",
+        "releaseNotesUnavailable": "Release notes for this update are not available in your language. Open the release page on GitHub to view details."
       }
     },
     "sysproxy": {

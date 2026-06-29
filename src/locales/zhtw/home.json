@@ -95,7 +95,19 @@
         "directMode": "直連模式",
         "group": "代理組",
         "proxy": "節點",
-        "noActiveNode": "暫無作用中的代理節點"
+        "noActiveNode": "暫無作用中的代理節點",
+        "noProxyNode": "No proxy node"
+      },
+      "status": {
+        "testing": "Testing",
+        "untested": "Not tested",
+        "error": "Error",
+        "timeout": "Timeout",
+        "highLatency": "High latency",
+        "mediumLatency": "Medium latency",
+        "goodLatency": "Good latency",
+        "excellentLatency": "Excellent latency",
+        "notInitialized": "Not initialized"
       }
     },
     "tests": {
