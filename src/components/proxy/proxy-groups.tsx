@@ -194,7 +194,10 @@ function ChainProxyGroups(props: {
     const groups = proxiesData?.groups
     if (!groups) return []
     return groups.filter(
-      (group: any) => group.type === 'Selector' || group.type === 'URLTest',
+      (group: any) =>
+        group.type === 'Selector' ||
+        group.type === 'URLTest' ||
+        group.type === 'Smart',
     )
   }, [proxiesData?.groups])
 
@@ -421,7 +424,7 @@ function NormalProxyGroups(props: { mode: string }) {
     }
   }, [handleScroll])
 
-  const { handleProxyGroupChange } = useProxySelection({
+  const { clearProxySelection, handleProxyGroupChange } = useProxySelection({
     onSuccess: () => {
       onProxies()
     },
@@ -433,11 +436,21 @@ function NormalProxyGroups(props: { mode: string }) {
 
   const handleChangeProxy = useCallback(
     (group: IProxyGroupItem, proxy: IProxyItem) => {
-      if (!['Selector', 'URLTest', 'Fallback'].includes(group.type)) return
+      if (!['Selector', 'URLTest', 'Fallback', 'Smart'].includes(group.type))
+        return
+
+      if (
+        ['Smart', 'URLTest'].includes(group.type) &&
+        group.now === proxy.name &&
+        group.fixed === proxy.name
+      ) {
+        void clearProxySelection(group.name)
+        return
+      }
 
       handleProxyGroupChange(group, proxy)
     },
-    [handleProxyGroupChange],
+    [clearProxySelection, handleProxyGroupChange],
   )
 
   // 滚到对应的节点
